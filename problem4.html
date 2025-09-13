@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Problem 4 — Student Finance Manager (Cost Estimate in ₹)</title>
+  <style>
+    :root{
+      --bg:#f7f9fb;
+      --card:#111313;
+      --muted:#6b7280;
+      --accent:#0f172a;
+      --white:#fff;
+      --shadow: 0 6px 18px rgba(15,23,42,0.08);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--accent);
+      -webkit-font-smoothing:antialiased;
+      padding:32px;
+    }
+    .container{
+      max-width:900px;
+      margin:0 auto;
+    }
+    header{
+      text-align:center;
+      margin-bottom:18px;
+    }
+    h1{
+      margin:0;
+      font-size:28px;
+      letter-spacing:0.4px;
+    }
+    p.lead{
+      margin:6px 0 22px;
+      color:var(--muted);
+    }
+
+    .card{
+      background:var(--white);
+      border-radius:12px;
+      box-shadow:var(--shadow);
+      padding:22px;
+      margin-bottom:18px;
+    }
+
+    .flex{
+      display:flex;
+      gap:18px;
+      align-items:flex-start;
+      flex-wrap:wrap;
+    }
+
+    .left{
+      flex:2 1 420px;
+      min-width:260px;
+    }
+    .right{
+      flex:1 1 260px;
+      min-width:220px;
+    }
+
+    .subtitle{
+      font-weight:600;
+      color:#0b1220;
+      margin-bottom:8px;
+    }
+
+    .desc{
+      color:#111827;
+      line-height:1.5;
+      margin-bottom:12px;
+      font-size:15px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:8px;
+    }
+    table thead th{
+      text-align:left;
+      font-size:13px;
+      color:var(--muted);
+      padding-bottom:8px;
+      border-bottom:1px solid #e6e9ee;
+    }
+    table tbody td{
+      padding:10px 0;
+      vertical-align:top;
+      border-bottom:1px dashed #eef2f7;
+      font-size:15px;
+    }
+    .amount{
+      text-align:right;
+      font-weight:600;
+    }
+    .total-row td{
+      padding-top:12px;
+      font-size:16px;
+    }
+
+    .small{
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    .pill{
+      display:inline-block;
+      background:#eef2ff;
+      color:#0b3b82;
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+      margin-top:6px;
+    }
+
+    .timeline{
+      margin-top:8px;
+    }
+    .tech{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin-top:8px;
+    }
+    .tech span{
+      background:#f0f5ff;
+      padding:6px 8px;
+      border-radius:6px;
+      font-size:13px;
+      color:#0b3b82;
+    }
+
+    @media (max-width:640px){
+      body{padding:16px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Problem 4 — Student Finance Manager</h1>
+      <p class="lead">AI-powered financial tool for students: expense categorization, predictive spending analysis, goal tracking, budget alerts and a predictive analytics dashboard.</p>
+    </header>
+
+    <section class="card flex">
+      <div class="left">
+        <div class="subtitle">Project Overview</div>
+        <p class="desc">
+          Build a web application that helps students manage money: automatically categorize expenses from uploads/manual entry, show predictive spending trends, let users set financial goals and provide alerts for budget breaches. Deliver a responsive web app with a predictive analytics dashboard and simple export features.
+        </p>
+
+        <div class="subtitle">Key Features</div>
+        <ul class="small">
+          <li>Automated expense categorization (rules + ML)</li>
+          <li>Spending trend predictions & visualizations</li>
+          <li>Goal tracking & budget alerts (email/push)</li>
+          <li>Admin dashboard with aggregated analytics</li>
+          <li>Export CSV / PDF reports</li>
+        </ul>
+
+        <div style="margin-top:12px;">
+          <div class="subtitle">Suggested Tech Stack</div>
+          <div class="tech">
+            <span>React (frontend)</span>
+            <span>Node/Express (API)</span>
+            <span>Postgres / MongoDB</span>
+            <span>Python (ML backend)</span>
+            <span>Charting: Chart.js / D3</span>
+            <span>Hosting: VPS / PaaS</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="right">
+        <div class="subtitle">Estimated Cost (Indian Rupees)</div>
+
+        <table aria-label="Cost estimate">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th class="amount">Cost (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>UI/UX & Design</td>
+              <td class="amount">₹ 15,000</td>
+            </tr>
+            <tr>
+              <td>Frontend Development</td>
+              <td class="amount">₹ 80,000</td>
+            </tr>
+            <tr>
+              <td>Backend & DB</td>
+              <td class="amount">₹ 30,000</td>
+            </tr>
+            <tr>
+              <td>Predictive Analytics / ML work</td>
+              <td class="amount">₹ 25,000</td>
+            </tr>
+            <tr>
+              <td>Testing & QA</td>
+              <td class="amount">₹ 10,000</td>
+            </tr>
+            <tr>
+              <td>Data acquisition / sample dataset</td>
+              <td class="amount">₹ 10,000</td>
+            </tr>
+            <tr>
+              <td>Hosting (1 year) & small infra</td>
+              <td class="amount">₹ 5,000</td>
+            </tr>
+
+            <tr class="total-row">
+              <td style="font-weight:700">Estimated Total</td>
+              <td class="amount" style="font-weight:700">₹ 175,000</td>
+            </tr>
+
+            <tr>
+              <td colspan="2" class="small">Per-student estimate (example): For 500 students → <strong>₹ 350 / student</strong> (₹ 175,000 ÷ 500 = ₹ 350)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div style="margin-top:12px;">
+          <div class="subtitle">Suggested Payment Milestones</div>
+          <div class="small">
+            • 30% on project start (₹ 52,500) <br>
+            • 40% on MVP delivery (₹ 70,000) <br>
+            • 30% on final delivery & acceptance (₹ 52,500)
+          </div>
+        </div>
+
+        <div style="margin-top:12px;">
+          <div class="subtitle">Timeline (typical, college project)</div>
+          <div class="small timeline">
+            8–12 weeks total: Requirements & design (2 wks) → Core dev (6 wks) → Testing & deployment (2–4 wks)
+          </div>
+        </div>
+
+      </aside>
+    </section>
+
+    <footer class="small" style="text-align:center; margin-top:12px;">
+      You can edit the figures above to match your college budget or split costs across teams. If you want a printable PDF version or a simplified one-page poster, tell me which parts to include and I’ll generate HTML accordingly.
+    </footer>
+  </div>
+</body>
+</html>
